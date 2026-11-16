@@ -99,26 +99,45 @@ Possible improvements include:
 * Main menu and level selection
 * High-score system
 
-## 📸 Screenshots
 
-Add gameplay screenshots here.
+## 🎮 In-Game Captures & Mechanics
 
-```text
-Coming soon
-```
+Direct captures from the running Unity build demonstrating cargo pickup states, roundabout navigation, and traffic avoidance.
 
-## 🎥 Gameplay
+<table>
+  <tr>
+    <td width="50%">
+      <img src="Screenshots%20and%20video/delivery-shot-1.png" alt="Initial Route and Pickup Zone" width="100%">
+      <p align="center"><b>Beat 01 — Initial Route & Pickup Zone</b></p>
+      <p>The blue delivery car navigates the avenue with top-down steering physics toward the marked green package zone.</p>
+    </td>
+    <td width="50%">
+      <img src="Screenshots%20and%20video/delivery-shot-2.png" alt="Vehicle State Transformation" width="100%">
+      <p align="center"><b>Beat 02 — Cargo Secured</b></p>
+      <p>Trigger collider collision detects cargo pickup and instantly changes the car's appearance to indicate the active delivery state.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="Screenshots%20and%20video/delivery-shot-3.png" alt="Roundabout Hazard Navigation" width="100%">
+      <p align="center"><b>Beat 03 — Drift & Obstacles</b></p>
+      <p>Navigate tight roundabout curves with rock colliders and speed boosts while managing centrifugal drift momentum.</p>
+    </td>
+    <td width="50%">
+      <img src="Screenshots%20and%20video/delivery-shot-4.png" alt="City Traffic and Time Pressure" width="100%">
+      <p align="center"><b>Beat 04 — Traffic Evasion</b></p>
+      <p>Dodge parked cars and street obstacles while racing against the countdown clock to secure maximum delivery multiplier points.</p>
+    </td>
+  </tr>
+</table>
 
-Add a gameplay video/GIF here.
+## 🎥 Gameplay Demo
 
-```text
-Coming soon
-```
+[▶ Watch Full Gameplay Video](https://drive.google.com/drive/u/1/folders/1PN1B1-pNbDUd6_U837CoFEVfL2vQlGxo)
+
 
 ## 👨‍💻 Author
 
 **Harshil Patel**
 
 Game Programming Student | Unity | C# | Unreal Engine
-
-[GitHub](https://github.com/Harshil2308)
