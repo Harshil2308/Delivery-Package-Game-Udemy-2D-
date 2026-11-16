@@ -136,6 +136,11 @@ Direct captures from the running Unity build demonstrating cargo pickup states, 
 [▶ Watch Full Gameplay Video](https://drive.google.com/drive/u/1/folders/1PN1B1-pNbDUd6_U837CoFEVfL2vQlGxo)
 
 
+## 🎮 Play the Game
+
+[▶ Play Delivery Package in Browser](https://harshil13.itch.io/delivery-package)
+
+
 ## 👨‍💻 Author
 
 **Harshil Patel**
